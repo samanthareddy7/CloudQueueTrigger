@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|c:\\users\\lab_services_student\\source\\repos\\queuetrigger\\queuetrigger\\queuetriggerfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|solutionrelative:queuetrigger\\queuetriggerfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|c:\\users\\lab_services_student\\source\\repos\\queuetrigger\\queuetrigger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|solutionrelative:queuetrigger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|c:\\users\\lab_services_student\\source\\repos\\queuetrigger\\queuetrigger\\queuetrigger.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|solutionrelative:queuetrigger\\queuetrigger.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|c:\\users\\lab_services_student\\source\\repos\\queuetrigger\\queuetrigger\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{886CED9F-F2DE-400A-AC2F-0DD5EFDD7F14}|QueueTrigger\\QueueTrigger.csproj|solutionrelative:queuetrigger\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QueueTrigger",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\QueueTrigger.csproj",
+              "RelativeDocumentMoniker": "QueueTrigger\\QueueTrigger.csproj",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\QueueTrigger.csproj",
+              "RelativeToolTip": "QueueTrigger\\QueueTrigger.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-03T22:42:39.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QueueTriggerFunction.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\QueueTriggerFunction.cs",
+              "RelativeDocumentMoniker": "QueueTrigger\\QueueTriggerFunction.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\QueueTriggerFunction.cs",
+              "RelativeToolTip": "QueueTrigger\\QueueTriggerFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:43:15.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\Program.cs",
+              "RelativeDocumentMoniker": "QueueTrigger\\Program.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\Program.cs",
+              "RelativeToolTip": "QueueTrigger\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:42:37.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\Function1.cs",
+              "RelativeDocumentMoniker": "QueueTrigger\\Function1.cs",
+              "ToolTip": "C:\\Users\\lab_services_student\\source\\repos\\QueueTrigger\\QueueTrigger\\Function1.cs",
+              "RelativeToolTip": "QueueTrigger\\Function1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T22:20:04.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
